@@ -16,7 +16,7 @@ _overall organization_
 ### ...
 
 # Information
-_each Chapter contains three (technically four) distinct parts: its corresponding **visual data**, **camera footage** (both GoPro & Tripod), & **journal entry**_
+_each Chapter contains three (technically four) distinct parts: its corresponding **camera footage** (both GoPro & Tripod), **visual data** (emotions, practical, and environment), & **journal entry**_
 ### One (Day 1)
 - Camera Footage (GoPro)
 - Camera Footage (Tripod)
